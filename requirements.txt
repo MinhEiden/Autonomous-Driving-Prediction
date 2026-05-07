@@ -1,0 +1,16 @@
+# Data & Math
+numpy
+pandas
+
+# Machine Learning
+scikit-learn
+xgboost
+optuna
+joblib
+
+# Bayesian & Statistics
+scipy
+
+# Visualization
+matplotlib
+seaborn
